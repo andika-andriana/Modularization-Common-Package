@@ -1,0 +1,14 @@
+# Swift Package Manager
+/.build/
+/Packages/
+/Package.pins
+/Package.resolved
+
+# Xcode / SwiftPM generated data
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+xcuserdata/
+DerivedData/
+
+# macOS metadata
+.DS_Store

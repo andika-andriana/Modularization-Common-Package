@@ -1,0 +1,41 @@
+/*
+  Localizable.strings
+  MySecondSubmission
+
+  Created by Andika Andriana on 07/09/25.
+*/
+
+"home.app" = "X Games";
+"home.title" = "Home";
+"home.loading" = "Loading…";
+"search.prompt" = "Search Games";
+
+"label.release" = "Release:";
+"detail.title" = "Game Detail";
+"detail.loading" = "Loading detail…";
+"detail.release" = "Release Date";
+
+"favorites.title" = "Favorites";
+"favorites.loading" = "Updating favorites…";
+"favorites.remove" = "Remove";
+"favorites.empty.title" = "No Favorites Yet";
+"favorites.empty.subtitle" = "Open a game detail and tap the heart icon to add it.";
+
+"about.title" = "About";
+"about.edit" = "Edit";
+"about.edit.title" = "Edit Profile";
+"about.name.placeholder" = "Full name";
+"about.job.placeholder" = "Job title";
+"about.email.placeholder" = "Email";
+"about.interests.placeholder" = "Interests";
+"about.validation.title" = "Incomplete Profile";
+"about.validation.message" = "Please fill all fields and use a valid email.";
+
+"action.retry" = "Retry";
+"action.save" = "Save";
+"action.ok" = "OK";
+
+"a11y.darkmode.on" = "Enable dark mode";
+"a11y.darkmode.off" = "Disable dark mode";
+"a11y.favorite" = "Mark as favorite";
+"a11y.unfavorite" = "Remove from favorites";

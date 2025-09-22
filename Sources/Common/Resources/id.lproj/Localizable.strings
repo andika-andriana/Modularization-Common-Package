@@ -1,0 +1,41 @@
+/*
+  Localizable.strings
+  MySecondSubmission
+
+  Created by Andika Andriana on 07/09/25.
+*/
+
+"home.app" = "X Games";
+"home.title" = "Beranda";
+"home.loading" = "Sedang memuat…";
+"search.prompt" = "Cari game";
+
+"label.release" = "Rilis:";
+"detail.title" = "Detail Game";
+"detail.loading" = "Memuat detail…";
+"detail.release" = "Tanggal rilis";
+
+"favorites.title" = "Favorit";
+"favorites.loading" = "Memperbarui favorit…";
+"favorites.remove" = "Hapus";
+"favorites.empty.title" = "Belum ada favorit";
+"favorites.empty.subtitle" = "Buka detail game lalu tekan ikon hati untuk menambahkannya.";
+
+"about.title" = "Tentang";
+"about.edit" = "Edit";
+"about.edit.title" = "Edit Profil";
+"about.name.placeholder" = "Nama lengkap";
+"about.job.placeholder" = "Pekerjaan";
+"about.email.placeholder" = "Email";
+"about.interests.placeholder" = "Minat";
+"about.validation.title" = "Profil belum lengkap";
+"about.validation.message" = "Harap isi seluruh kolom dan gunakan email yang valid.";
+
+"action.retry" = "Coba lagi";
+"action.save" = "Simpan";
+"action.ok" = "OK";
+
+"a11y.darkmode.on" = "Aktifkan mode gelap";
+"a11y.darkmode.off" = "Nonaktifkan mode gelap";
+"a11y.favorite" = "Tambah ke favorit";
+"a11y.unfavorite" = "Hapus dari favorit";
